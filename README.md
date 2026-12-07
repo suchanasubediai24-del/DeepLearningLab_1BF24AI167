@@ -1,0 +1,7 @@
+Deep Learning Lab -1BF24AI167
+- Self Learning Lab Program 1: Implementation of Gradient Descent Variants, Momentum vs. Adaptive Optimizers with Learning Rate Scheduling, Overfitting and Regularization Techniques (Dropout, L2 Regularization, Data Augmentation, Early Stopping), and Plain vs. Residual MLPs on Fashion-MNIST.
+- Self Learning Lab Program 2: Hugging Face Hub, Dataset Loading (uoft-cs/cifar10), Model Cards, NumPy 2D Convolution and Max-Pooling, Kernel/Stride/Padding Exploration, and Basic PyTorch CNN for CIFAR-10 Classification.
+- Self Learning Lab Program 3: Residual CNN Architectures, Plain vs. Residual CNN Comparison, Data Augmentation, Batch Normalization, MobileNetV3 Transfer Learning, Frozen Feature Extraction, Partial Fine-Tuning, Feature Maps Visualization, and Grad-CAM.
+- Self Learning Lab Program 4: AG News Text Classification using Multi-Kernel 1D CNN, Mean-Pooled Embedding Baseline, Gated-Convolution Extension, and Ablation Study.
+- Self Learning Lab Program 5: NumPy Implementation of RNN and Backpropagation Through Time (BPTT), Numerical Gradient Verification, Hidden-State Visualization, MFCC Feature Extraction, and Spoken-Digit Classification.
+- Self Learning Lab Program 6: SimpleRNN, LSTM, and GRU Comparison on a Synthetic Memory Task, Vanishing/Exploding Gradients and Gradient Clipping, and Masked Sentiment Classification using Stacked Bidirectional Recurrent Layers.
